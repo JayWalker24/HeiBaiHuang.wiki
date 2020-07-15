@@ -1,12 +1,12 @@
-## Development
+# Development
 
-Current branch setup: development -> test -> master (prod)
+* Current branch setup: development -> test -> master (prod)
 
 
 ***
 ## TBD
-Automated CI/CD with Jenkins
+* Automated CI/CD with Jenkins
 
-Initial deployment to cloud (most likely something with AWS Elastic Beanstalk)
+* Initial deployment to cloud (most likely something with AWS Elastic Beanstalk)
 
-Required reviewers for PRs
+* Required reviewers for PRs
